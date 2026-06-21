@@ -1,0 +1,29 @@
+# Environment variables and secrets — NEVER commit these
+.env
+*.env
+kaggle.json
+
+# Datasets — too large for git, downloaded fresh via Kaggle API
+seg_train/
+seg_test/
+*.zip
+
+# Model files — large binary outputs
+*.keras
+*.tflite
+*.h5
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
